@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator" role="application" aria-label="Calculadora">
+        <div class="display" aria-live="polite" aria-atomic="true">
+            <div class="previous-operand" aria-label="Expressão anterior"></div>
+            <div class="current-operand" aria-label="Valor atual">0</div>
+        </div>
+
+        <div class="buttons" role="group" aria-label="Teclas da calculadora">
+            <button class="btn action" data-action="clear" aria-label="Limpar tudo">AC</button>
+            <button class="btn action" data-action="delete" aria-label="Apagar último">DEL</button>
+            <button class="btn action" data-action="percent" aria-label="Porcentagem">%</button>
+            <button class="btn operator" data-action="divide" aria-label="Dividir">÷</button>
+
+            <button class="btn number" data-action="7" aria-label="Sete">7</button>
+            <button class="btn number" data-action="8" aria-label="Oito">8</button>
+            <button class="btn number" data-action="9" aria-label="Nove">9</button>
+            <button class="btn operator" data-action="multiply" aria-label="Multiplicar">×</button>
+
+            <button class="btn number" data-action="4" aria-label="Quatro">4</button>
+            <button class="btn number" data-action="5" aria-label="Cinco">5</button>
+            <button class="btn number" data-action="6" aria-label="Seis">6</button>
+            <button class="btn operator" data-action="subtract" aria-label="Subtrair">−</button>
+
+            <button class="btn number" data-action="1" aria-label="Um">1</button>
+            <button class="btn number" data-action="2" aria-label="Dois">2</button>
+            <button class="btn number" data-action="3" aria-label="Três">3</button>
+            <button class="btn operator" data-action="add" aria-label="Somar">+</button>
+
+            <button class="btn number zero" data-action="0" aria-label="Zero">0</button>
+            <button class="btn number" data-action="decimal" aria-label="Decimal">.</button>
+            <button class="btn action" data-action="toggle-sign" aria-label="Alternar sinal">±</button>
+            <button class="btn equals" data-action="equals" aria-label="Igual">=</button>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
